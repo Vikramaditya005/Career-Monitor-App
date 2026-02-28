@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+career_history.json
+profile_data.json
